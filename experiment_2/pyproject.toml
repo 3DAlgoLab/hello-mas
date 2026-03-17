@@ -1,0 +1,17 @@
+[project]
+name = "model-comparator"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "trimesh",
+    "open3d",
+    "numpy",
+    "scipy",
+    "rtree>=1.4.1",
+]
+
+[tool.uv.workspace]
+members = [
+    "backend",
+]

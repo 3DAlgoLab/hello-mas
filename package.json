@@ -1,0 +1,21 @@
+{
+  "name": "@mjakl/pi-orchestrator-router",
+  "version": "0.1.0",
+  "description": "Intelligent orchestrator skill that routes complex tasks to multi-agent workflows",
+  "main": "skills/orchestrator-router/SKILL.md",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mjakl/pi-orchestrator-router.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/3DAlgoLab/hello-mas/issues"
+  },
+  "homepage": "https://github.com/3DAlgoLab/hello-mas#readme"
+}
